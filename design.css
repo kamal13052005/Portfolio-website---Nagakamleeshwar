@@ -1,0 +1,169 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    margin: 16px;
+    margin-top: 10px;
+    font-family: "Young Serif", serif;
+}
+.young-serif-regular {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.container{
+    padding: 30px;
+}
+.portfolio-header{
+    color: white;
+    background-color: black;
+    padding-left: 20px ;
+    padding-bottom: 10px;
+    border-radius: 12px;
+}
+.portfolio-header__contact{
+    color: white;
+    background-color: orange;
+    display: inline-block;
+    padding-left: 8px;
+    padding-right: 8px ;
+    padding-bottom: 4px;
+    padding-top: 4px;
+    margin-top: 9px;
+}
+.portfolio-header__name{
+    font-size: 38px;
+    padding-top: 10px;
+}
+.portfolio-header__role{
+    margin-top: 9px;
+    font-size: 20px;
+}
+.portfolio-about{
+    margin-top: 15px;
+}
+.portfolio-about__desc{
+    margin-top: 8px;
+}
+.portfolio-interests{
+    margin-top: 15px;
+    background-color: rgba(0, 0, 255, 0.655) ;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px;
+    height: 145px;
+    vertical-align: top;
+  
+}
+.portfolio-interests__list{
+    list-style: none;
+    color: black;
+}
+.portfolio-projects{
+    margin-top: 15px;
+    color: black;
+    background-color: orangered;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px;
+    vertical-align: top;
+}
+.portfolio-projects li{
+    list-style: none;
+}
+.portfolio-footer{
+    color: white;
+    background-color: black;
+    margin-top: 15px;
+    padding-left: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.portfolio-footer__name{
+    margin-top: 8px;
+}
+.portfolio-footer__media a{
+    color: skyblue;
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+.container{
+    padding: 30px;
+}
+.young-serif-regular {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    margin: 16px;
+    margin-top: 10px;
+    font-family: "Young Serif", serif;
+}
+
+.portfolio-header{
+    color: white;
+    background-color: black;
+    padding-left: 20px ;
+    padding-bottom: 10px;
+    border-radius: 12px;
+}
+.portfolio-header__back{
+    color: white;
+    background-color: orange;
+    display: inline-block;
+    padding-left: 8px;
+    padding-right: 8px ;
+    padding-bottom: 4px;
+    padding-top: 4px;
+    margin-top: 9px;
+}
+.portfolio-header__name{
+    font-size: 38px;
+    padding-top: 10px;
+}
+.portfolio-header__role{
+    margin-top: 3px;
+    font-size: 20px;
+}
+.portfolio-footer{
+    color: white;
+    background-color: black;
+    margin-top: 15px;
+    padding-left: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.portfolio-footer__name{
+    margin-top: 8px;
+}
+.portfolio-footer__media a{
+    color: skyblue;
+}
+.contact-form__input, .contact-form__textarea, .contact-form__submit{
+    margin-top: 10px;
+}
+.contact-form__input{
+    padding: 5px;
+    border: 0;
+    border-bottom: 1px black solid;
+}
+.contact-form__textarea{
+    padding: 5px;
+    border: 1px black solid;
+    height: 40px;
+}
+.contact-form__submit{
+    padding-left: 20px;
+    padding-right: 20px ;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: black;
+    background-color: orange;
+    border: none;
+    border-radius: 5px;
+}
